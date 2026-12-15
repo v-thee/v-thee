@@ -3,7 +3,7 @@
 <!-- THERESA VALIENTE | LUXURY EDITORIAL -->
 
 <p align="center">
-  <img src="./assets/gifs/leopard-eyes.gif" width="100%" alt="Leopard Eyes Banner"/>
+  <img src="./assets/gifs/leopard-eyes.mp4" width="100%" alt="Leopard Eyes Banner"/>
 </p>
 
 <table width="100%">
