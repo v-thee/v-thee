@@ -3,11 +3,15 @@
 <!-- THERESA VALIENTE | LUXURY EDITORIAL -->
 
 <p align="center">
+<<<<<<< HEAD
   <img
     src="./assets/gifs/leopard-eyes.gif"
     width="100%"
     alt="Theresa's animated leopard eyes banner"
   />
+=======
+  <img src="./assets/gifs/leopard-eyes.mp4" width="100%" alt="Leopard Eyes Banner"/>
+>>>>>>> 3ca3a52b1be8aa1af34112327f30209c3d4e549a
 </p>
 
 <table width="100%">
