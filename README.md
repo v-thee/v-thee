@@ -18,10 +18,10 @@
 
 <p><sub>IT STUDENT · BUSINESS ANALYTICS</sub></p>
 
-<p>
+<h3>
   A mind for data.<br/>
   An eye for design.
-</p>
+</h3>
 
 <p>
 A creative mind with an analytical perspective. Interested in technology, thoughtful design, and meaningful digital experiences.
